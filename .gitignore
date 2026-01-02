@@ -1,0 +1,12 @@
+# Python & Venv
+__pycache__/
+*.py[cod]
+venv/
+.env
+
+# Mac System Files
+.DS_Store
+
+# Data (Optional: exclude PDF if you don't want it on GitHub)
+data/
+*.pdf
